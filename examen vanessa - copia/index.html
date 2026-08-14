@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initinal-sacale=1.0">
+    <title> Pagina Principal</title>
+</head>
+<body>
+    <!--Empieza el formulario 1-->
+    <form action="platillos.php" method="post">
+        <label for="platillo_id">ID del platillo</label>
+        <input type="number" name="id_platillo" id="id_platillo"> <br>
+        <label for="nombre">Nombre del Platillo</label>
+        <input type="text" name="nombre_platillo" id="nombre_platillo"> <br>
+        <label for="precio">Precio del platillo</label>
+        <input type="number" name="precio_platillo" id="precio_platillo"> <br>
+        <label for="descripcion">Descripcion del platillo</label>
+        <input type="text" name="descripcion_platillo" id="descripcion_platillo"> <br>
+        <input type="submit" value="Enviar">
+    </form>
+    <!--Termina el formulario 1-->
+    <!--Empieza el formulario 2-->
+        <form action="cocineros.php" method="post">
+        <label for="cocinero_id">ID del cocinero</label>
+        <input type="text" name="id_cocinero" id="id_cocinero"> <br>
+        <label for="nombre">Nombre del cocinero</label>
+        <input type="text" name="nombre_cocinero" id="nombre_cocinero"> <br>
+        <label for="apellido">Apellido del cocinero</label>
+        <input type="text" name="apellido_cocinero" id="apellido_cocinero"> <br>
+        <label for="telefono">Numero del cocinero</label>
+        <input type="number" name="telefono_cocinero" id="telefono_cocinero"> <br>
+        <label for="direccion">Direccion del cocinero</label>
+        <input type="text" name="direccion_cocinero" id="direccion_cocinero"> <br>
+        <label for="correo_electronico">Correo del cocinero</label>
+        <input type="text" name="correo_cocinero" id="correo_cocinero"> <br>
+        <label for="especialidad_id">ID de la especialidad</label>
+        <input type="text" name="id_especialidad" id="id_especialidad"> <br>
+        <input type="submit" value="Enviar">
+    </form>
+    <!--Termina el formulario 2-->
+    <!--Empieza el formulario 3-->
+    <form action="especialidad.php" method="post">
+        <label for="especialidad_id">ID de la especialidad</label>
+        <input type="text" name="id_especialidad" id="id_especialidad"> <br>
+        <label for="nombre">Nombre de la especialidad</label>
+        <input type="text" name="nombre_especialidad" id="nombre_especialidad"> <br>
+        <label for="descripcion">Descripcion de la especiaidad:</label>
+        <input type="text" name="descripcion_especialidad" id="descripcion_especialidad"> <br>
+        <input type="submit" value="Enviar">
+     </form >
+    <!--Termina el formulario 3-->
+    <!--Empieza el formulario 4-->
+         <form action="cocineroplatillo.php" method="post">
+        <label for="cocineroplatillo_id">ID del cocineroplatillo</label>
+        <input type="text" name="id_cocineroplatillo" id="id_cocineroplatillo"> <br>
+        <label for="cocinero_id">ID del Cocinero</label>
+        <input type="text" name="id_cocinero" id="id_cocinero"> <br>
+        <label for="platillo_id">ID del platillo</label>
+        <input type="text" name="id_de_platillo" id="id_de_platillo"> <br>
+        <label for="descripcion">Descripcion del cocineroplatillo:</label>
+        <input type="text" name="descripcion_cocineroplatillo" id="descripcion_cocineroplatillo"> <br>
+        <input type="submit" value="Enviar">
+     </form >
+    <!--Termina el formulario 4-->
+    <!--Empieza el formulario 5-->
+    <form action="ingredientes.php" method="post">
+        <label for="ingrediente_id">ID del ingrediente</label>
+        <input type="text" name="id_ingrediente" id="id_ingrediente"> <br>
+        <label for="nombre">Nombre del ingrediente</label>
+        <input type="text" name="nombre_ingrediente" id="nombre_ingrediente"> <br>
+        <label for="precio">Precio del ingrediente</label>
+        <input type="text" name="precio_ingrediente" id="precio_ingrediente"> <br>
+        <label for="fecha_vencimiento">Fecha de vencimiento del ingrediente</label>
+        <input type="date" name="vencimiento_ingrediente" id="vencimiento_ingrediente"> <br>
+        <input type="submit" value="Enviar">
+     </form >
+    <!--Termina el formulario 5-->
+    <!--Empieza el formulario 6-->
+    <form action="ingredientesplatillos.php" method="post">
+        <label for="ingredienteplatillo_id">ID del ingredienteplatillo</label>
+        <input type="text" name="id_ingredienteplatillo" id="id_ingredienteplatillo"> <br>
+        <label for="platillo_id">ID del platillo</label>
+        <input type="text" name="id_de_platillo" id="id_de_platillo"> <br>
+        <label for="ingrediente_id">ID del ingrediente</label>
+        <input type="text" name="id_ingrediente" id="id_ingrediente"> <br>
+        <label for="descripcion">descripcion del ingredienteplatillo</label>
+        <input type="text" name="descripcion_ingrediente" id="descripcion_ingrediente"> <br>
+        <input type="submit" value="Enviar">
+     </form >
+</body>
+</html>
